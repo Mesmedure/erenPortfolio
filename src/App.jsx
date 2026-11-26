@@ -29,7 +29,7 @@ export default function App() {
       <header className="site-header">
         <div className="page-width header-inner">
           <button className="menu-trigger" popoverTarget="main-menu" ref={trigger} aria-label="Main menu">
-            <img src="/eren-logo-small.svg" alt="" width="45" height="25" />
+            <img src={`${import.meta.env.BASE_URL}eren-logo-small.svg`} alt="" width="45" height="25" />
             <span className="menu-glyph" aria-hidden="true" />
           </button>
           <nav id="main-menu" className="menu-panel" aria-label="Main menu" ref={menu} popover="auto">
@@ -58,3 +58,4 @@ export default function App() {
     </>
   );
 }
+

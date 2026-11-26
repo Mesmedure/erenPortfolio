@@ -28,7 +28,7 @@ export default function Home() {
         <span className="side-word side-word-right" aria-hidden="true">Design</span>
         <div className="hero-center">
           <h1 id="home-title">
-            <img className="hero-logo" src="/eren-akbulut-logo.svg"
+            <img className="hero-logo" src={`${import.meta.env.BASE_URL}eren-akbulut-logo.svg`}
               alt="Eren Akbulut — Designer and Web Developer" width="1258" height="350" />
           </h1>
           <p className="mobile-role" aria-hidden="true">Designer · Web developer</p>
@@ -62,3 +62,4 @@ export default function Home() {
     </main>
   );
 }
+

@@ -3,7 +3,7 @@ import { useRef } from "react";
 export default function Artwork({ file, alt, caption, className = "", width, height }) {
   const dialog = useRef(null);
   const fullImage = useRef(null);
-  const original = `/images/${file}.png`;
+  const original = `${import.meta.env.BASE_URL}images/${file}.png`;
 
   function enlarge(event) {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -15,7 +15,7 @@ export default function Artwork({ file, alt, caption, className = "", width, hei
   return (
     <figure className={`artwork ${className}`}>
       <a className="art-link" href={original} onClick={enlarge} aria-label={`Enlarge: ${caption}`}>
-        <img src={`/images/${file}.webp`} alt={alt} width={width} height={height} loading="lazy" />
+        <img src={`${import.meta.env.BASE_URL}images/${file}.webp`} alt={alt} width={width} height={height} loading="lazy" />
         <span className="enlarge-mark" aria-hidden="true">+</span>
       </a>
       <figcaption>{caption}</figcaption>
@@ -33,3 +33,4 @@ export default function Artwork({ file, alt, caption, className = "", width, hei
     </figure>
   );
 }
+

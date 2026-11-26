@@ -15,10 +15,11 @@ const router = createBrowserRouter([
       { path: "projects", element: <Projects /> },
     ],
   },
-]);
+], { basename: import.meta.env.BASE_URL });
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <RouterProvider router={router} />
   </StrictMode>
 );
+
